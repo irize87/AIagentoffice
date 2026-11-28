@@ -38,5 +38,10 @@ Thumbs.db
 /prebuilt/
 /scripts/
 /docs/
+/migration/gateway/
+/migration/worker/
+/migration/prebuilt/
+/migration/scripts/
+/migration/docs/
 *.exe
 *.zip
