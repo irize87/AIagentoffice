@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+
+# Rust
+worker/cokacdir/target/
+worker/crates/aioffice-hooks/target/
+
+# Data & secrets
+data/
+gateway/data/
+.env
+.env.local
+scripts/secrets/
+scripts/_*.txt
+scripts/diag/*.txt
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# 공개 원격에는 데모와 채팅 화면만 둔다
+/gateway/
+/worker/
+/prebuilt/
+/scripts/
+/docs/
+*.exe
+*.zip

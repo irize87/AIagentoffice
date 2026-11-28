@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI Agent Office">
+  <defs>
+    <linearGradient id="aio-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7b8ff7"/>
+      <stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#aio-bg)"/>
+  <g stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.9">
+    <line x1="32" y1="32" x2="20" y2="20"/>
+    <line x1="32" y1="32" x2="44" y2="20"/>
+    <line x1="32" y1="32" x2="20" y2="44"/>
+    <line x1="32" y1="32" x2="44" y2="44"/>
+  </g>
+  <circle cx="32" cy="32" r="6" fill="#ffffff"/>
+  <circle cx="20" cy="20" r="6" fill="#f87171" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="44" cy="20" r="6" fill="#60a5fa" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="20" cy="44" r="6" fill="#a78bfa" stroke="#ffffff" stroke-width="2.5"/>
+  <circle cx="44" cy="44" r="6" fill="#fb923c" stroke="#ffffff" stroke-width="2.5"/>
+</svg>

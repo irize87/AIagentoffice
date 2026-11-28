@@ -1,0 +1,68 @@
+.demo-banner {
+  position: sticky;
+  top: 0;
+  z-index: 80;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 14px;
+  background: #0f172a;
+  color: #f8fafc;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.demo-banner-text {
+  margin: 0;
+  flex: 1 1 280px;
+}
+
+.demo-banner code {
+  font-family: ui-monospace, Consolas, monospace;
+  background: rgba(255, 255, 255, 0.12);
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.demo-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.demo-banner-btn {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: transparent;
+  color: #f8fafc;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.demo-banner-btn-play {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+.demo-banner-btn-stop {
+  background: #b45309;
+  border-color: #b45309;
+}
+
+.demo-banner-hint {
+  flex: 1 0 100%;
+  margin: 0;
+  color: #fde68a;
+}
+
+.demo-app .app-shell {
+  height: calc(100vh - 74px);
+  min-height: 0;
+}
+
+.demo-app .login-page {
+  min-height: calc(100vh - 74px);
+}
